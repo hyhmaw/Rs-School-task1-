@@ -1,0 +1,1 @@
+console.log('File c.cjs has been required (side effect).');
